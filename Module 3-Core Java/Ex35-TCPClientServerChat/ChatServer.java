@@ -1,0 +1,36 @@
+import java.io.*;
+import java.net.*;
+public class ChatServer {
+    public static void main(String[] args) {
+        try {
+            ServerSocket serverSocket = new ServerSocket(5000);
+            System.out.println("Server started. Waiting for client...");
+
+            Socket socket = serverSocket.accept();
+            System.out.println("Client connected!");
+            BufferedReader in = new BufferedReader(new InputStreamReader(socket.getInputStream()));
+            PrintWriter out = new PrintWriter(socket.getOutputStream(), true);
+            BufferedReader serverInput = new BufferedReader(new InputStreamReader(System.in));
+            String clientMsg, serverMsg;
+            while (true) {
+                clientMsg = in.readLine();
+                if (clientMsg == null || clientMsg.equalsIgnoreCase("Bye")) {
+                    System.out.println("Client disconnected.");
+                    break;
+                }
+                System.out.println("Client: " + clientMsg);
+                System.out.print("Server: ");
+                serverMsg = serverInput.readLine();
+                out.println(serverMsg);
+                if (serverMsg.equalsIgnoreCase("Bye")) {
+                    break;
+                }
+            }
+            socket.close();
+            serverSocket.close();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+}

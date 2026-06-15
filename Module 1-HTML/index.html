@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Community Connect | Local Events Hub</title>
+    <!-- External CSS - points to Module 1-CSS3/styles.css -->
+    <link rel="stylesheet" href="../Module 1-CSS3/styles.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+    <div class="logo">🎪 CityEvents</div>
+    <ul class="nav-links">
+        <li><a href="#home">🏠 Home</a></li>
+        <li><a href="#events">📅 Events</a></li>
+        <li><a href="#register">✍️ Register</a></li>
+        <li><a href="#contact">📞 Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME section -->
+<section id="home" class="section">
+    <div id="welcomeBanner" class="welcome-card">
+        <div class="welcome-text">
+            <h3>✨ Discover & Connect</h3>
+            <p style="font-size: 1.1rem; margin-top: 0.5rem;">Join amazing local gatherings, meet new people, and make memories.</p>
+            <span class="offer-badge">🎟️ Early bird discounts – limited seats!</span>
+        </div>
+        <div class="welcome-icon">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23fdebd0' stroke='%23e67e22' stroke-width='2'/%3E%3Ctext x='50' y='68' font-size='48' text-anchor='middle' fill='%23e67e22' font-family='Arial'%3E🎉%3C/text%3E%3C/svg%3E"
+                 alt="Celebration icon">
+        </div>
+    </div>
+</section>
+
+<!-- EVENTS section -->
+<section id="events" class="section">
+    <h2>🌟 Upcoming Experiences</h2>
+    <div class="event-container">
+        <div class="eventCard" data-event="music">
+            <img class="event-img zoomable" src="https://picsum.photos/id/29/400/300" alt="Music night live band" loading="lazy">
+            <div class="event-info">
+                <p>🎸 Music Night Live</p>
+                <div class="event-date">📆 June 28, 7:00 PM</div>
+                <div class="tiny-hint">⭐ Double-click image to zoom</div>
+            </div>
+        </div>
+        <div class="eventCard" data-event="tech">
+            <img class="event-img zoomable" src="https://picsum.photos/id/26/400/300" alt="Tech workshop coding" loading="lazy">
+            <div class="event-info">
+                <p>💻 AI & Tech Workshop</p>
+                <div class="event-date">📆 July 5, 10:00 AM</div>
+                <div class="tiny-hint">⭐ Double-click image to zoom</div>
+            </div>
+        </div>
+        <div class="eventCard" data-event="food">
+            <img class="event-img zoomable" src="https://picsum.photos/id/127/400/300" alt="Food festival street food" loading="lazy">
+            <div class="event-info">
+                <p>🍜 Global Food Festival</p>
+                <div class="event-date">📆 July 12, 12:00 PM</div>
+                <div class="tiny-hint">⭐ Double-click image to zoom</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- REGISTER section -->
+<section id="register" class="section">
+    <h2>📝 Secure Your Spot</h2>
+    <div class="form-card">
+        <form id="eventForm">
+            <input type="text" id="regName" placeholder="Full name *" required>
+            <input type="email" id="regEmail" placeholder="Email address *" required>
+            <select id="eventType">
+                <option value="Music Night">🎵 Music Night – $15</option>
+                <option value="Tech Workshop">💡 Tech Workshop – $25</option>
+                <option value="Food Festival">🍽️ Food Festival – $10</option>
+            </select>
+            <textarea id="regMessage" placeholder="Any special requests or dietary notes? (optional)" rows="3"></textarea>
+            <button type="submit" id="registerBtn">✨ Register Now</button>
+        </form>
+        
+        <div class="message-wrapper">
+            <output id="output"></output>
+            <div class="tiny-hint">✅ We'll send confirmation to your email.</div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT section - PROFESSIONAL & CLEAN DESIGN -->
+<section id="contact" class="section">
+    <h2>💬 Get in Touch</h2>
+    <div class="contact-grid">
+        <div class="contact-info">
+            <!-- Email Card -->
+            <div class="contact-card">
+                <div class="contact-icon">📧</div>
+                <h4>Email</h4>
+                <p><a href="mailto:supportteam@cityevents.com">supportteam@cityevents.com</a></p>
+            </div>
+            <!-- Phone Card -->
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h4>Phone</h4>
+                <p>+91 93427 77166</p>
+            </div>
+            <!-- Address Card -->
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h4>Address</h4>
+                <p>WhiteTown, Puducherry, India</p>
+            </div>
+            <!-- Hours Card -->
+            <div class="contact-card">
+                <div class="contact-icon">🕒</div>
+                <h4>Mon - Fri</h4>
+                <p>9:00 AM – 6:00 PM</p>
+            </div>
+        </div>
+        
+        <!-- Social Sidebar -->
+        <div class="social-section">
+            <h4>⭐ Connect With Us</h4>
+            <p>Follow for updates, event launches & community stories</p>
+            <div class="social-icons">
+                <span>📘</span>
+                <span>🐦</span>
+                <span>📸</span>
+                <span>💼</span>
+            </div>
+            <p style="font-size: 0.75rem; margin-top: 1rem; opacity: 0.7;">@cityevents | #CommunityHub</p>
+        </div>
+    </div>
+</section>
+
+<div class="footer-note">
+    <p>© 2025 CityEvents Hub — bringing neighbors together · All events are family-friendly</p>
+</div>
+
+<!-- External JavaScript - points to Module 1-JavaScript/main.js -->
+<script src="../Module 1-JavaScript/main.js"></script>
+</body>
+</html>
